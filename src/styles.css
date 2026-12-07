@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+html { scroll-padding-bottom: 96px; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #17202a; line-height: 1.5; }
+main { max-width: 1100px; margin: auto; padding: 16px 16px 96px; }
+h2 { font-size: 1.1rem; margin: 0 0 4px; }
+h2, p, dd { overflow-wrap: anywhere; }
+.filters { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-weight: 600; }
+.check { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.check input { width: 20px; height: 20px; }
+input[type=search], select, button { font: inherit; min-height: 44px; padding: 8px 12px; border: 1px solid #6b7480; border-radius: 6px; background: #fff; color: inherit; max-width: 100%; }
+input[type=search], select { width: 100%; }
+button { cursor: pointer; }
+button:hover { background: #e8eefc; }
+:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+.toast { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 2; margin: 0 auto; max-width: 480px; padding: 12px 16px; border-radius: 8px; background: #14532d; color: #fff; pointer-events: none; }
+.toast:empty { padding: 0; }
+.save.is-saved { background: #1e3a8a; border-color: #1e3a8a; color: #fff; }
+.layout { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.cards li { display: grid; min-width: 0; }
+.card, .detail, .empty { background: #fff; border: 1px solid #cbd1d8; border-radius: 10px; padding: 16px; min-width: 0; }
+.card { display: flex; flex-direction: column; }
+.card p { margin: 4px 0; }
+.card.selected { border: 2px solid #1d4ed8; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 12px; }
+.detail { order: -1; align-self: start; }
+dt { font-weight: 600; } dd { margin: 0 0 8px; }
+@media (max-width: 759px) {
+  .layout.open > section { display: none; }
+}
+@media (min-width: 760px) {
+  .filters { grid-template-columns: 2fr 1fr 1fr auto auto; align-items: end; }
+  .layout.open { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .detail { order: 0; position: sticky; top: 16px; }
+}

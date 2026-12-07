@@ -1,0 +1,7 @@
+Checkpoint,Claim,Evidence,Not yet done
+1,Component tree and wireframes,README.md; wireframes.md; worksheet-01.csv,Hand sketch if your course requires one
+2,Six items with list and detail,worksheet-02.csv; component-notes.md; T01 T09 T10,
+3,Filters combine and saves survive reload,T04 T05 T07 T08; demo-recording.webm,
+4,Browser tests and no console errors,test-results.csv; bug-log.csv; accessibility-review.md,Physical phone and screen reader
+5,Three issues fixed,change-log.csv; before-after,Feedback from a real user
+6,Handover,README.md; demo-script.md; worksheet-06.csv,Peer run and narrated 3-minute demo

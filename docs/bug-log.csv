@@ -1,0 +1,6 @@
+ID,Found by,Bug,Status
+B01,Screenshot review,Phone detail shown together with the full list,Fixed
+B02,Screenshot review,Save message out of view when saving lower cards,Fixed
+B03,Screenshot and code review,Saved state weak and visible label did not match accessible name,Fixed
+B04,After screenshot,New bottom message covered the last card's buttons,"Mitigated with bottom and scroll padding; still overlays briefly"
+B05,First test run,Installed test library did not match the available browser,Fixed by pinning playwright 1.63.0

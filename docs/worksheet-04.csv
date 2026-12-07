@@ -1,0 +1,16 @@
+Test ID,Viewport or state,Steps,Expected,Actual evidence
+T01,1280px,Initial load card count,6,6 (PASS)
+T02,1280px,Blank (spaces only) search,6,6 (PASS)
+T03,1280px,"Mixed-case search ""iNtErN""",2,2 (PASS)
+T04,1280px,Search + type + location combine,1,1 (PASS)
+T05,1280px,No-match empty state,No opportunities match these filters.,No opportunities match these filters. (PASS)
+T06,1280px,Clear filters,6,6 (PASS)
+T07,1280px,Saved-only with nothing saved,You have not saved anything yet.,You have not saved anything yet. (PASS)
+T08,1280px,Saved item survives reload,1,1 (PASS)
+T09,1280px,"Keyboard: Enter opens, Escape returns focus",open-s2,open-s2 (PASS)
+T10,1280px,Keyboard: Tab reaches all card buttons,12,12 (PASS)
+T11,320px,"No horizontal overflow at 320px, long title open",true,true (PASS)
+T12,390px,"No horizontal overflow at 390px, long title open",true,true (PASS)
+T15,390px,Phone: list hidden while detail open; closing returns focus,"false,open-s6","false,open-s6 (PASS)"
+T13,1280px,Corrupt saved data does not crash,6,6 (PASS)
+T14,1280px,Console errors during run,0,0 (PASS)

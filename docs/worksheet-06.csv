@@ -1,0 +1,5 @@
+Reviewer task,Run step,Expected outcome,Evidence file
+Search,Type intern,Only internships shown,
+Filter,Choose location Delhi,Only Product Internship (Sample) shown,
+Save,Press Save on that card,Button turns filled and a message appears,
+Reload,Reload then tick Saved only,Product Internship (Sample) is still listed,

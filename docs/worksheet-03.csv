@@ -1,0 +1,8 @@
+Action,Input,State change,Visible feedback,Persistence
+Search,text,filters.query,list and count update,no
+Filter type,select,filters.type,list and count update,no
+Filter location,select,filters.location,list and count update,no
+Saved only,checkbox,filters.savedOnly,list or empty message,no
+Save or unsave,button,saved IDs,button style and text plus toast,localStorage
+Open detail,button,selectedId,detail view,no
+Clear filters,button,filters reset,full list,no

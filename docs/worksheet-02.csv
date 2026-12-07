@@ -1,0 +1,9 @@
+Card or detail,Data field,Semantic element,Keyboard action,State
+Card,title,h2,none,none
+Card,organisation type location,p,none,none
+Card,View details,button,Enter or Space opens,selectedId
+Card,Save,button,Enter or Space toggles,saved
+Detail,title,h2 (focus target),Escape closes,selectedId
+Detail,organisation type location deadline,dl dt dd,none,none
+Detail,description,p,none,none
+Detail,Close details,button,Enter or Space closes,selectedId

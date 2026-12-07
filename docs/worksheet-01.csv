@@ -1,0 +1,6 @@
+Component,Inputs or props,Local state,Shared state,Purpose
+App,none,"items, status, filters, selectedId, message",owns it (plus saved),Coordinate the dashboard
+Filters,"items, filters, onChange, onClear",none,filters,Narrow the list
+OpportunityCard,"item, saved, selected, onOpen, onSave",none,"saved, selectedId",Summarise one item
+Detail,"item, saved, onSave, onClose",none (a ref for focus),"saved, selectedId",Show one item in full
+SaveButton,"title, saved, onSave",none,saved,Save or unsave

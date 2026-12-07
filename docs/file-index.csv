@@ -1,0 +1,41 @@
+File,Purpose
+.gitignore,Project configuration
+README.md,Start here: setup and design choices
+docs/accessibility-review.md,Checkpoint evidence
+docs/before-after/after-phone-detail.png,Before and after screenshots
+docs/before-after/after-save-feedback.png,Before and after screenshots
+docs/before-after/before-phone-detail.png,Before and after screenshots
+docs/before-after/before-save-feedback.png,Before and after screenshots
+docs/bug-log.csv,Checkpoint evidence
+docs/change-log.csv,Checkpoint evidence
+docs/component-notes.md,Checkpoint evidence
+docs/demo-recording.webm,Checkpoint evidence
+docs/demo-script.md,Checkpoint evidence
+docs/desktop.png,Checkpoint evidence
+docs/phone-320.png,Checkpoint evidence
+docs/phone-390.png,Checkpoint evidence
+docs/test-results.csv,Checkpoint evidence
+docs/wireframes.md,Checkpoint evidence
+docs/worksheet-01.csv,Checkpoint evidence
+docs/worksheet-02.csv,Checkpoint evidence
+docs/worksheet-03.csv,Checkpoint evidence
+docs/worksheet-04.csv,Checkpoint evidence
+docs/worksheet-05.csv,Checkpoint evidence
+docs/worksheet-06.csv,Checkpoint evidence
+index.html,Project configuration
+package-lock.json,Project configuration
+package.json,Project configuration
+public/opportunities.csv,Sample data
+src/App.jsx,App source
+src/components/Detail.jsx,App source
+src/components/Filters.jsx,App source
+src/components/OpportunityCard.jsx,App source
+src/components/SaveButton.jsx,App source
+src/csv.js,App source
+src/main.jsx,App source
+src/styles.css,App source
+src/useSaved.js,App source
+tests/e2e.mjs,Browser tests
+vite.config.js,Project configuration
+docs/evidence-log.csv,Checkpoint evidence
+docs/file-index.csv,This index

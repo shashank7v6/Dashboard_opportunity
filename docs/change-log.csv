@@ -1,0 +1,4 @@
+Issue,User impact,Change,Retest,Trade off
+"On phones, detail sat above the full list","Long page, list and detail mixed together",List hidden while detail is open,T15 and after-phone-detail.png,Must close detail to see other cards
+Save message sat near the filters,Not visible when saving a card further down,Fixed message at the bottom for 4 seconds,after-save-feedback.png,"Can briefly overlap content; bottom padding and scroll padding added"
+"Saved button looked like unsaved; visible text 'Saved' did not match its spoken name 'Unsave'",State easy to miss; harder for voice control,Filled style and visible text 'Unsave',T08 and T10 still pass,Button names the action rather than the state; star and fill show state
